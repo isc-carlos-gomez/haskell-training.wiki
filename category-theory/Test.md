@@ -34,14 +34,14 @@ Example of a function `f` defined in Haskell:
 
 Graphical representation:
 
-![An arrow](images/Arrow.png)
+![An arrow](https://user-images.githubusercontent.com/7043153/110193552-8fa63180-7e02-11eb-8c25-fc80cd871b3c.png)
 
 Composition
 -----------
 Arrows must compose, in other words, for every two arrows connected one after another there is
 always a third arrow that goes from the beginning of the first arrow to the end of the second arrow:
 
-![Composition](images/Composition.png)
+![Composition](https://user-images.githubusercontent.com/7043153/110193599-d005af80-7e02-11eb-8c95-7f8a97dfb108.png)
 
 In the previous image every arrow has a name, if they were Haskell functions and we would explore
 their types, they would look something like this:
@@ -57,7 +57,7 @@ is Haskell to Math, they both use the same notation for composition!
 In a category with three arrows connected one after another will also exist arrows for the 
 composition of those three arrows:
 
-![Associativity](images/Associativity.png)
+![Associativity](https://user-images.githubusercontent.com/7043153/110193597-cf6d1900-7e02-11eb-8dc2-1f773610e143.png)
 
 Then the resulting graph can be navigated from `A` to `D` in any of the following ways:
 
@@ -80,7 +80,7 @@ composition is associative and it doesn't matter in which orde we compose arrows
 Every object has an arrow to itself that is considered the unit of composition and has no impact 
 when composed with another arrow:
 
-![Identity](images/Identity.png)
+![Identity](https://user-images.githubusercontent.com/7043153/110193601-d005af80-7e02-11eb-8c94-24b56d64a177.png)
 
 In the image, starting on `A`, we can follow `id` and then `f`, or `f` and then `id` and we always 
 arraive to the same place, which is `B`. This demonstrates how composing an identity arrow with any 
@@ -109,13 +109,13 @@ Category Examples
 -----------------
 
 ### Generic Category
-![Generic category](images/Category.png)
+![Generic category](https://user-images.githubusercontent.com/7043153/110193598-d005af80-7e02-11eb-9bab-ff85b895f981.png)
 
 ### World Wide Web as a Category
-![WWW Category](images/WWW_Category.png)
+![WWW Category](https://user-images.githubusercontent.com/7043153/110193602-d005af80-7e02-11eb-8917-b850979d762c.png)
 
 ### Some Haskell Types composing a Category
-![Haskell Category](images/Haskell_Category.png)
+![Haskell Category](https://user-images.githubusercontent.com/7043153/110193600-d005af80-7e02-11eb-91a7-902f31cd259d.png)
 
 Coding Challenges
 -----------------
